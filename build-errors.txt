@@ -1,0 +1,23 @@
+components/ui/limelight-nav.tsx(80,13): error TS2322: Type '(el: HTMLAnchorElement | null) => HTMLAnchorElement | null' is not assignable to type 'Ref<HTMLAnchorElement> | undefined'.
+  Type '(el: HTMLAnchorElement | null) => HTMLAnchorElement | null' is not assignable to type '(instance: HTMLAnchorElement | null) => void | (() => VoidOrUndefinedOnly)'.
+    Type 'HTMLAnchorElement | null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+      Type 'null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+components/ui/limelight-nav.tsx(86,15): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and 'className' does not exist in type 'Partial<unknown> & Attributes'.
+components/ui/limelight-nav.tsx(88,19): error TS18046: 'icon.props' is of type 'unknown'.
+components/ui/pricing.tsx(15,32): error TS2307: Cannot find module './button' or its corresponding type declarations.
+components/ui/pricing.tsx(185,11): error TS2322: Type 'RefObject<HTMLDivElement | null>' is not assignable to type 'RefObject<HTMLDivElement>'.
+  Type 'HTMLDivElement | null' is not assignable to type 'HTMLDivElement'.
+    Type 'null' is not assignable to type 'HTMLDivElement'.
+components/ui/radial-orbital-timeline.tsx(197,17): error TS2322: Type '(el: HTMLDivElement | null) => HTMLDivElement | null' is not assignable to type 'Ref<HTMLDivElement> | undefined'.
+  Type '(el: HTMLDivElement | null) => HTMLDivElement | null' is not assignable to type '(instance: HTMLDivElement | null) => void | (() => VoidOrUndefinedOnly)'.
+    Type 'HTMLDivElement | null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+      Type 'null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+src/app/page.tsx(1,30): error TS2307: Cannot find module '@/components/ui/limelight-nav' or its corresponding type declarations.
+src/app/page.tsx(2,29): error TS2307: Cannot find module '@/components/ui/splite' or its corresponding type declarations.
+src/app/page.tsx(3,27): error TS2307: Cannot find module '@/components/ui/spotlight' or its corresponding type declarations.
+src/app/page.tsx(4,35): error TS2307: Cannot find module '@/components/ui/radial-orbital-timeline' or its corresponding type declarations.
+src/app/page.tsx(5,32): error TS2307: Cannot find module '@/components/ui/pricing' or its corresponding type declarations.
+src/app/page.tsx(6,29): error TS2307: Cannot find module '@/components/ui/social-links' or its corresponding type declarations.
+src/app/page.tsx(7,46): error TS2307: Cannot find module '@/components/ui/parallax-scroll-feature-section' or its corresponding type declarations.
